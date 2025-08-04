@@ -1,0 +1,5 @@
+"0",""
+"0","ggsave(""Treeplot_GO_BP - pICvsDMSO_up - dpi300.png"", device = ""png"", dpi = 300,"
+"0","       units = ""px"", height = 720*3.5, width = 2080*3.5)"
+"0","ggsave(""Treeplot_GO_BP - pICvsDMSO_up - dpi600.png"", device = ""png"", dpi = 600,"
+"0","       units = ""px"", height = 720*7, width = 2080*7)"

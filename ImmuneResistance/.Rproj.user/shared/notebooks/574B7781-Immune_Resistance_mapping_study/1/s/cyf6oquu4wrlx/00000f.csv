@@ -1,0 +1,2 @@
+"0","nice_surv_plot(tcga, tcga$res[,""pictop100""], main = ""TCGA melanoma \nAntiviral signature"","
+"0","               xlim = 15, direction = -1)"

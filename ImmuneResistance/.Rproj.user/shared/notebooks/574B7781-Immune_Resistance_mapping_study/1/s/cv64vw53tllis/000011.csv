@@ -1,0 +1,4 @@
+"0",""
+"0","ggsave(""SurvivalCurve/TCGA Melanoma top100 JQ1 + poly(IC) vs DMSO.png"", "
+"0","       dpi = 300, width = 2080*4.5, height = 720*4.5, "
+"0","       device = ""png"", units = ""px"")"

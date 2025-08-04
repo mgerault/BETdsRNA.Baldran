@@ -1,0 +1,12 @@
+"0","library(Rtsne)"
+"0","set.seed(123)"
+"0","sc_malignant_tsne <- t(sc_malignant$tpm)"
+"0","sc_malignant_tsne <- Rtsne(sc_malignant_tsne)"
+"0","sc_malignant_tsne <- as.data.frame(sc_malignant_tsne$Y)"
+"0","colnames(sc_malignant_tsne) <- c(""tSNE1"", ""tSNE2"")"
+"0",""
+"0","sc_malignant_tsne$cells <- colnames(sc_malignant$tpm)"
+"0","sc_malignant_tsne$samples <- sc_malignant$samples"
+"0","sc_malignant_tsne$Immune_Resistance <- sc_malignant$res$resu"
+"2","Erreur dans sc_malignant$res$resu : $ operator is invalid for atomic vectors
+"

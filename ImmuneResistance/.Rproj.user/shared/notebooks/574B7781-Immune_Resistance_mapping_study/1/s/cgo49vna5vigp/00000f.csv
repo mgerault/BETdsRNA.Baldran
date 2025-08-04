@@ -1,0 +1,6 @@
+"0","### upload data"
+"0","cohort2 <- readRDS(""Data/ValidationCohorts/ValidationCohort2.rds"") # cohort 2"
+"0","cohort2$tpm <- readr::read_csv(""ValidationCohort2/ValCo2_tpm_resistance.csv"","
+"0","                          show_col_types = FALSE) %>%"
+"0","  tibble::column_to_rownames(""...1"")"
+"0","cohort2$genes <- rownames(cohort2$tpm)"

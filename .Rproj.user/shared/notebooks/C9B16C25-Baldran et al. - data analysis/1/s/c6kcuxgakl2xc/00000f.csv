@@ -1,0 +1,204 @@
+"0","mypred <- res.sig[c(""resu.up"", ""resu.down"", ""exc.up"", ""exc.down"")]"
+"0",""
+"0","## pIC vs DMSO"
+"0","mypred$pictop100 <- pic_up_tcga$gene_name[1:100]"
+"0",""
+"0","## JQ1_pIC vs DMSO_LIPO"
+"0","mypred$JQ1_pICvsDMSOtop100.down <- JQ1_pICvsDMSO_down_tcga$gene_name[1:100]"
+"0","mypred$JQ1_pICvsDMSOtop100.up <- JQ1_pICvsDMSO_up_tcga$gene_name[1:100]"
+"0",""
+"0","## JQ1_pIC vs pIC"
+"0","mypred$JQ1_pICvspICtop100.down <- JQ1_pICvspIC_down_tcga$gene_name[1:100]"
+"0","mypred$JQ1_pICvspICtop100.up <- JQ1_pICvspIC_up_tcga$gene_name[1:100]"
+"0",""
+"0","## IFNy vs DMSO"
+"0","mypred$IFNytop100.down <- IFNy_down_tcga$gene_name[1:100]"
+"0","mypred$IFNytop100.up <- IFNy_up_tcga$gene_name[1:100]"
+"0",""
+"0","## JQ1 vs DMSO"
+"0","mypred$JQ1top100.down <- JQ1_down_tcga$gene_name[1:100]"
+"0","mypred$JQ1top100.up <- JQ1_up_tcga$gene_name[1:100]"
+"0",""
+"0","## JQ1_IFNy vs DMSO"
+"0","mypred$JQ1_IFNyvsDMSOtop100.down <- JQ1_IFNyvsDMSO_down_tcga$gene_name[1:100]"
+"0","mypred$JQ1_IFNyvsDMSOtop100.up <- JQ1_IFNyvsDMSO_up_tcga$gene_name[1:100]"
+"0",""
+"0","## JQ1_IFNy vs IFNy"
+"0","mypred$JQ1_IFNyvsIFNytop100.down <- JQ1_IFNyvsIFNy_down_tcga$gene_name[1:100]"
+"0","mypred$JQ1_IFNyvsIFNytop100.up <- JQ1_IFNyvsIFNy_up_tcga$gene_name[1:100]"
+"0",""
+"0","tcga <- compute.samples.res.scores(r = tcga,"
+"0","                                   res.sig = mypred, cell.sig = cell.sig,"
+"0","                                   cc.sig = NULL,"
+"0","                                   residu.flag = F, num.rounds = 1000)"
+"1","[1]"
+"1"," ""Computing also random scores."""
+"1","
+"
+"1","[1]"
+"1"," ""Computing also random scores."""
+"1","
+"
+"1","[1]"
+"1"," ""No merge."""
+"1","
+"
+"0","venn <- VennDiagram::venn.diagram(list(""Antiviral\nsignature"" = mypred$pictop100,"
+"0","                                       ""JQ1+poly(I:C)\nvs DMSO up"" = mypred$JQ1_pICvsDMSOtop100.up,"
+"0","                                       ""JQ1+poly(I:C)\nvs DMSO down"" = mypred$JQ1_pICvsDMSOtop100.down), "
+"0","                                  filename = NULL,"
+"0","                                  disable.logging = TRUE, margin = 0.05,"
+"0","                                  fill = c(""blue"", ""red"", ""orange""), lwd = 2, cex = 2,"
+"0","                                  main = ""Overlap signature genes in TCGA melanoma cohort"","
+"0","                                  main.fontface = ""bold"", main.cex = 1.8,"
+"0","                                  fontface = ""bold"", fontfamiliy = ""sans"","
+"0","                                  cat.cex = 1.6, cat.fontface = ""bold"","
+"0","                                  cat.fontfamily = ""sans"")"
+"1","INFO [2025-03-11 09:41:34] [[1]]
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] list(`Antiviral\nsignature` = mypred$pictop100, `JQ1+poly(I:C)\nvs DMSO up` = mypred$JQ1_pICvsDMSOtop100.up, 
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34]     `JQ1+poly(I:C)\nvs DMSO down` = mypred$JQ1_pICvsDMSOtop100.down)
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] 
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] $filename
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] NULL
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] 
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] $disable.logging
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] [1] TRUE
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] 
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] $margin
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] [1] 0.05
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] 
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] $fill
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] c(""blue"", ""red"", ""orange"")
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] 
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] $lwd
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] [1] 2
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] 
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] $cex
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] [1] 2
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] 
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] $main
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] [1] ""Overlap signature genes in TCGA melanoma cohort""
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] 
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] $main.fontface
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] [1] ""bold""
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] 
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] $main.cex
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] [1] 1.8
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] 
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] $fontface
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] [1] ""bold""
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] 
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] $fontfamiliy
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] [1] ""sans""
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] 
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] $cat.cex
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] [1] 1.6
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] 
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] $cat.fontface
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] [1] ""bold""
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] 
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] $cat.fontfamily
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] [1] ""sans""
+"
+"1",""
+"1","INFO [2025-03-11 09:41:34] 
+"
+"0","png(""VennDiagram_TCGA_AntiviralSignature - dpi300.png"", "
+"0","    width=12, height=12, units = ""in"", res=300)"
+"0","grid::grid.newpage()"
+"0","grid::grid.draw(venn)"
+"0","dev.off()"
+"1","null device "
+"1","
+"
+"1","          1 "
+"1","
+"

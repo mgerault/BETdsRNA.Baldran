@@ -1,0 +1,6 @@
+"0",""
+"0","# saving the plot in png format"
+"0","ggsave(""Dotplot_GO_BP - JQ1_pICvspIC_up - dpi300.png"", device = ""png"", dpi = 300,"
+"0","       units = ""px"", height = 1720, width = 2080)"
+"0","ggsave(""Dotplot_GO_BP - JQ1_pICvspIC_up - dpi600.png"", device = ""png"", dpi = 600,"
+"0","       units = ""px"", height = 1720*2, width = 2080*2)"

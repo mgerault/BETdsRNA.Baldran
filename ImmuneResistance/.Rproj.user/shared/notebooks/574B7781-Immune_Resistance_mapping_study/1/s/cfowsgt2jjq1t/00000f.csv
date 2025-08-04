@@ -1,0 +1,7 @@
+"0","pic_up <- readr::read_tsv(""../Result_X204SC24090297-Z01-F001_Homo_sapiens/4.Differential/1.deglist/DMSO_pICvsDMSO_LIPO/DMSO_pICvsDMSO_LIPO_deg_up.xls"","
+"0","                          show_col_types = FALSE)"
+"0","pic_up <- pic_up[,c(""gene_name"", ""log2FoldChange"", ""padj"")]"
+"0",""
+"0","combo_hits <- readr::read_tsv(""../Result_X204SC24090297-Z01-F001_Homo_sapiens/4.Differential/1.deglist/JQ1_pICvsDMSO_pIC/JQ1_pICvsDMSO_pIC_deg_all.xls"","
+"0","                          show_col_types = FALSE)"
+"0","combo_hits <- combo_hits[,c(""gene_name"", ""log2FoldChange"", ""padj"")]"

@@ -1,0 +1,18 @@
+"0","# pIC"
+"0","meanLog2CPM_pIC <- rowMeans(log2(cpm(counts_pIC) + 1))"
+"0","message(paste(sum(meanLog2CPM_pIC <= 0.01), ""genes were filtered out from the poly(I:C) count dataset""))"
+"2","29762 genes were filtered out from the poly(I:C) count dataset
+"
+"0","counts_pIC <- counts_pIC[meanLog2CPM_pIC > 0.01, ]"
+"0","message(paste(""The poly(I:C) count dataset now contains"", nrow(counts_pIC)))"
+"2","The poly(I:C) count dataset now contains 28973
+"
+"0","# IFNy"
+"0","meanLog2CPM_IFNy <- rowMeans(log2(cpm(counts_IFNy) + 1))"
+"0","message(paste(sum(meanLog2CPM_IFNy <= 0.01), ""genes were filtered out from the IFNY count dataset""))"
+"2","30211 genes were filtered out from the IFNY count dataset
+"
+"0","counts_IFNy <- counts_IFNy[meanLog2CPM_IFNy > 0.01, ]"
+"0","message(paste(""The IFNY count dataset now contains"", nrow(counts_IFNy)))"
+"2","The IFNY count dataset now contains 28524
+"

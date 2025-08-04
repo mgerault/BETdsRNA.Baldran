@@ -1,0 +1,4 @@
+"0",""
+"0","# saving the plot in png format"
+"0","ggsave(""Dotplot_GO_BP_DMSO-pICvsDMSO-LIPO_up.png"", device = ""png"", dpi = 300,"
+"0","       units = ""px"", height = 1720, width = 2080)"

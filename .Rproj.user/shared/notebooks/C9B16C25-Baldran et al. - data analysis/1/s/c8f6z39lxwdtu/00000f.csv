@@ -1,0 +1,8 @@
+"0","x <- normcounts_IFNy_matrix[metadata$gene_id[which(!is.na(match(metadata$gene_name, MYC_targets)))],]"
+"0","x <- x[-which(apply(x, 1, function(y) any(is.na(y)))),] %>%"
+"0","  tibble::rownames_to_column(""gene_id"") %>%"
+"0","  left_join(metadata[,c(""gene_id"", ""gene_name"")], by = ""gene_id"") %>%"
+"0","  dplyr::select(-gene_id) %>%"
+"0","  tibble::column_to_rownames(""gene_name"")"
+"0","x <- as.matrix(x)"
+"0","colnames(x) <- sub(""JQ1_IFNY"", ""JQ1 + IFNY"", colnames(x))"

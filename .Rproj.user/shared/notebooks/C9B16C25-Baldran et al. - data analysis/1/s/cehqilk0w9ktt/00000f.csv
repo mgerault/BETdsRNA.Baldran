@@ -1,0 +1,3 @@
+"0","p <- pheatmap(x[pic_go_restovir,], "
+"0","              main = ""poly(I:C) hits related to 'Response to virus'"", "
+"0","              cluster_cols = FALSE)"
